@@ -1,0 +1,25 @@
+# Compiled files
+*.exe
+*.o
+*.out
+cuda_vision
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated dataset
+data/input/
+
+# Environment files
+.env
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
